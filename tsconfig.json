@@ -18,10 +18,14 @@
         "name": "next"
       }
     ],
+
+    "baseUrl": "src",
+
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"]    // <-- FIXED
     }
   },
+
   "include": [
     "next-env.d.ts",
     "**/*.ts",
